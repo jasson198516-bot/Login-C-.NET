@@ -1,0 +1,56 @@
+# ==========================
+# Visual Studio / .NET Framework
+# ==========================
+
+# Carpetas de compilación
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Archivos de Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# NuGet
+packages/
+*.nupkg
+*.nuget.props
+*.nuget.targets
+
+# Archivos de compilación de recursos
+*.dll
+*.pdb
+*.exe
+*.cache
+
+# Carpeta de publicación / ClickOnce
+publish/
+ClientBin/
+*.publishsettings
+
+# Resultados de pruebas
+TestResults/
+[Tt]est[Rr]esult*/
+
+# ==========================
+# Datos sensibles del proyecto
+# ==========================
+
+# Excluye tu App.config real (con credenciales de BD)
+App.config
+!App.config.example
+
+# ==========================
+# Sistema Operativo / Editor
+# ==========================
+Thumbs.db
+.DS_Store
+*.swp
+*~
